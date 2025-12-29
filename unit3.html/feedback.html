@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Form Validation</title>
+
+<style>
+    body{
+        background:linear-gradient(to right,#ffecd2,#fcb69f);
+        font-family:Arial, sans-serif;
+    }
+    .container{
+        width:400px;
+        background:#fff;
+        margin:50px auto;
+        padding:25px;
+        border-radius:10px;
+        box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    }
+    h2{
+        text-align:center;
+        color:#333;
+    }
+    label{
+        font-weight:bold;
+    }
+    input, select{
+        width:100%;
+        padding:8px;
+        margin:8px 0;
+        border:1px solid #ccc;
+        border-radius:5px;
+    }
+    small{
+        color:red;
+    }
+    button{
+        width:100%;
+        padding:10px;
+        background:#ff7043;
+        color:white;
+        border:none;
+        border-radius:5px;
+        font-size:16px;
+        cursor:pointer;
+    }
+</style>
+
+<script>
+    // oninput event
+    function checkName(){
+        let name = document.getElementById("name").value;
+        if(name.length < 3 || name.length > 15){
+            document.getElementById("nameMsg").innerHTML =
+            "Name must be 3 to 15 characters";
+        } else {
+            document.getElementById("nameMsg").innerHTML = "";
+        }
+    }
+
+    // onsubmit event
+    function validateForm(){
+        let name = document.getElementById("name").value;
+        let email = document.getElementById("email").value;
+        let password = document.getElementById("password").value;
+        let gender = document.querySelector('input[name="gender"]:checked');
+        let college = document.getElementById("college").value;
+        let course = document.getElementById("course").value;
+
+        if(name === ""){
+            alert("Name is required");
+            return false;
+        }
+
+        if(email === ""){
+            alert("Email is required");
+            return false;
+        }
+
+        if(password.length < 6){
+            alert("Password must be at least 6 characters");
+            return false;
+        }
+
+        if(!gender){
+            alert("Please select gender");
+            return false;
+        }
+
+        if(college === ""){
+            alert("Please select your college");
+            return false;
+        }
+
+        if(course === ""){
+            alert("Please select a course");
+            return false;
+        }
+
+        alert("Registration Successful 🎉");
+        return true;
+    }
+</script>
+</head>
+
+<body>
+
+<div class="container">
+<h2>Student Registration</h2>
+
+<form onsubmit="return validateForm()">
+
+    <label>Your Name</label>
+    <input type="text" id="name" placeholder="Enter your name"
+           oninput="checkName()">
+    <small id="nameMsg"></small>
+
+    <label>Email</label>
+    <input type="email" id="email" placeholder="Enter your email">
+
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Min 6 characters">
+
+    <label>Gender</label><br>
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female
+    <input type="radio" name="gender"> Other
+    <br><br>
+
+    <label>Which college are you studying in?</label>
+    <select id="college">
+        <option value="">-- Select College --</option>
+        <option>ABC College of Technology</option>
+        <option>XYZ Institute of Management</option>
+        <option>National Degree College</option>
+        <option>Other</option>
+    </select>
+    <label>Course</label>
+    <select id="course">
+        <option value="">-- Select Course --</option>
+        <option>BCA</option>
+        <option>B.Tech</option>
+        <option>B.Sc</option>
+        <option>MCA</option>
+        <option>Web Development</option>
+        <option>Data Science</option>
+        <option>Artificial Intelligence</option>
+    </select>
+
+    <button type="submit">Submit</button>
+
+</form>
+</div>
+
+</body>
+</html>

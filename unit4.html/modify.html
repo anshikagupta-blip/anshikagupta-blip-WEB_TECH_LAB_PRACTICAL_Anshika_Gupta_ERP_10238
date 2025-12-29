@@ -1,0 +1,79 @@
+<html>
+<head>
+    <title>Create and Manipulate Elements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            padding: 30px;
+        }
+
+        h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            margin-top: 15px;
+        }
+
+        li {
+            padding: 8px;
+            margin-bottom: 5px;
+            background-color: #e3f2fd;
+            border-radius: 5px;
+        }
+
+        button {
+            margin-right: 10px;
+            margin-top: 10px;
+            padding: 8px 14px;
+            border: none;
+            background-color: #1976d2;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0d47a1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Student Skills (DOM Manipulation)</h2>
+
+    <ul id="skillList">
+        <li>HTML</li>
+        <li>CSS</li>
+    </ul>
+
+    <button onclick="addSkill()">Add Skill</button>
+    <button onclick="updateSkill()">Modify Skill</button>
+    <button onclick="removeSkill()">Remove Skill</button>
+
+    <script>
+        function addSkill() {
+            var newItem = document.createElement("li");
+            newItem.textContent = "JavaScript";
+            document.getElementById("skillList").appendChild(newItem);
+        }
+
+        function updateSkill() {
+            var list = document.getElementById("skillList");
+            if (list.children.length > 0) {
+                list.children[0].textContent = "HTML5 (Updated)";
+            }
+        }
+
+        function removeSkill() {
+            var list = document.getElementById("skillList");
+            if (list.children.length > 0) {
+                list.removeChild(list.lastElementChild);
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+<html>
+<head>
+    <title>JavaScript Conditional and Looping</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ffecd2, #fcb69f);
+        }
+
+        .box{
+            width: 460px;
+            margin: 80px auto;
+            background-color: #ffffff;
+            padding: 22px;
+            border-radius: 14px;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+        }
+
+        h2{
+            text-align: center;
+            color: #6a0572;
+            margin-bottom: 15px;
+        }
+
+        button{
+            margin: 6px;
+            padding: 9px 14px;
+            background-color: #ff6f61;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        button:hover{
+            background-color: #e63946;
+        }
+
+        #output{
+            margin-top: 18px;
+            padding: 12px;
+            background-color: #f1f5f9;
+            border-left: 5px solid #6a0572;
+            border-radius: 6px;
+            color: #333;
+            font-size: 15px;
+        }
+    </style>
+
+    <script>
+        function checkNumber(){
+            var num = 10;
+            var text = "";
+
+            if(num > 0){
+                text = "Conditional Result: The number is positive.";
+            }else{
+                text = "Conditional Result: The number is negative.";
+            }
+
+            document.getElementById("output").innerHTML = text;
+        }
+        function forLoop(){
+            var result = "For Loop Output:<br>";
+
+            for(var i = 1; i <= 5; i++){
+                result += i + "<br>";
+            }
+
+            document.getElementById("output").innerHTML = result;
+        }
+        function whileLoop(){
+            var i = 1;
+            var result = "While Loop Output:<br>";
+
+            while(i <= 5){
+                result += i + "<br>";
+                i++;
+            }
+
+            document.getElementById("output").innerHTML = result;
+        }
+        function doWhileLoop(){
+            var i = 1;
+            var result = "Do While Loop Output:<br>";
+
+            do{
+                result += i + "<br>";
+                i++;
+            }while(i <= 5);
+
+            document.getElementById("output").innerHTML = result;
+        }
+    </script>
+</head>
+
+<body>
+
+    <div class="box">
+        <h2>JavaScript Conditional & Looping</h2>
+
+        <button onclick="checkNumber()">If–Else</button>
+        <button onclick="forLoop()">For Loop</button>
+        <button onclick="whileLoop()">While Loop</button>
+        <button onclick="doWhileLoop()">Do While Loop</button>
+
+        <div id="output">
+            Output will be displayed here
+        </div>
+    </div>
+
+</body>
+</html>
+
+
+           

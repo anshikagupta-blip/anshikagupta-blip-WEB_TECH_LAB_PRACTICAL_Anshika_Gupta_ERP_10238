@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<head>
+    <title>Creative Responsive Page</title>
+
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(to bottom, #eef6ff, #ffffff);
+            padding: 1rem;
+        }
+
+        header{
+            background-color: #5f27cd;
+            color: white;
+            text-align: center;
+            padding: 1.2rem;
+            border-radius: 12px;
+            font-size: 1.6rem;
+        }
+
+        .card{
+            background-color: white;
+            margin-top: 1.2rem;
+            padding: 1.2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color: #341f97;
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        p{
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #555;
+        }
+        @media (min-width: 600px){
+            header{
+                font-size: 2rem;
+            }
+
+            .cards{
+                display: flex;
+                gap: 1.5rem;
+            }
+
+            .card{
+                width: 50%;
+            }
+        }
+        @media (min-width: 992px){
+            body{
+                padding: 3vw;
+            }
+
+            header{
+                max-width: 70%;
+                margin: auto;
+            }
+
+            .cards{
+                max-width: 70%;
+                margin: 2rem auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        My Introduction
+    </header>
+
+    <div class="cards">
+        <div class="card">
+            <h2>About Me</h2>
+            <p>
+                My name is Anshika Gupta. I am learning web development and enjoy
+                creating clean and responsive web pages using HTML and CSS.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Responsive Design</h2>
+            <p>
+                This page is built using mobile-first design, flexible units and
+                media queries to adapt smoothly on mobile, tablet and desktop screens.
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>

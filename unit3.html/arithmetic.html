@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Arithmetic Calculator</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #eef6ff;
+        }
+
+        .box{
+            width: 350px;
+            margin: 100px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #4a69bd;
+            text-align: center;
+        }
+
+        h2{
+            color: #2c3e50;
+        }
+
+        input{
+            width: 90%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        button{
+            padding: 8px 12px;
+            margin: 5px;
+            background-color: #4a69bd;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: #1e3799;
+        }
+
+        #result{
+            margin-top: 15px;
+            font-weight: bold;
+            color: green;
+        }
+    </style>
+
+    <script>
+        function add(){
+            var a = Number(document.getElementById("num1").value);
+            var b = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerHTML = "Result = " + (a + b);
+        }
+
+        function subtract(){
+            var a = Number(document.getElementById("num1").value);
+            var b = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerHTML = "Result = " + (a - b);
+        }
+
+        function multiply(){
+            var a = Number(document.getElementById("num1").value);
+            var b = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerHTML = "Result = " + (a * b);
+        }
+
+        function divide(){
+            var a = Number(document.getElementById("num1").value);
+            var b = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerHTML = "Result = " + (a / b);
+        }
+    </script>
+</head>
+
+<body>
+
+    <div class="box">
+        <h2>Arithmetic Calculator</h2>
+
+        <input type="number" id="num1" placeholder="Enter first number">
+        <input type="number" id="num2" placeholder="Enter second number">
+
+        <br>
+
+        <button onclick="add()">Add</button>
+        <button onclick="subtract()">Subtract</button>
+        <button onclick="multiply()">Multiply</button>
+        <button onclick="divide()">Divide</button>
+
+        <div id="result"></div>
+    </div>
+
+</body>
+</html>

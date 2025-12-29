@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors Demonstration</title>
+
+    <style>
+        /* 1. UNIVERSAL SELECTOR */
+        *{
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color: #eef6ff;
+        }
+
+        /* 2. ID SELECTOR */
+        #main{
+            width: 500px;
+            background-color: white;
+            margin: 80px auto;
+            padding: 20px;
+            border: 2px solid #4a69bd;
+            border-radius: 10px;
+        }
+
+        /* 3. GROUP SELECTOR */
+        h1, h2{
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        /* 4. CLASS SELECTOR */
+        .text{
+            color: green;
+            font-size: 16px;
+        }
+
+        /* 5. DESCENDANT SELECTOR */
+        div p{
+            background-color: #f2f7ff;
+            padding: 10px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="main">
+        <h1>CSS Selectors</h1>
+
+        <p class="text">
+            My name is Anshika Gupta. I am learning HTML and CSS to create simple
+            and attractive web pages. This paragraph is styled using a class selector.
+        </p>
+
+        <p>
+            I am interested in web designing and enjoy learning new CSS concepts.
+            This paragraph is styled using a descendant selector.
+        </p>
+
+        <h2>Group Selector Example</h2>
+    </div>
+
+</body>
+</html>
